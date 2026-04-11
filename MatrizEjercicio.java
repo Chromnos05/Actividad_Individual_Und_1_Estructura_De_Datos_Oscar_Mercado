@@ -5,9 +5,9 @@ public class MatrizEjercicio {
     public static void main(String[] args) {
         // Declaración e inicialización de una matriz 3x3
         int[][] matriz = {
-            {1, 2, 3},
-            {4, 5, 6},
-            {7, 8, 9}
+                { 1, 2, 3 },
+                { 4, 5, 6 },
+                { 7, 8, 9 }
         };
 
         // Mostrar la matriz
