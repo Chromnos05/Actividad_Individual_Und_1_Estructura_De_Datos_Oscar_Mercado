@@ -10,14 +10,17 @@ public class MatrizEjercicio {
                 { 7, 8, 9 }
         };
 
-        // Mostrar el recorrido por columnas
-        System.out.println("\nRecorrido por columnas:");
-        for (int j = 0; j < matriz[0].length; j++) { // Iterar sobre columnas
-            for (int i = 0; i < matriz.length; i++) { // Iterar sobre filas
+        // Recorrido por filas y cálculo de la suma total
+        int sumaTotal = 0;
+        System.out.println("Recorrido por filas:");
+        for (int i = 0; i < matriz.length; i++) {
+            for (int j = 0; j < matriz[i].length; j++) {
                 System.out.print(matriz[i][j] + " ");
+                sumaTotal += matriz[i][j];
             }
-            System.out.println(); // Salto después de cada columna procesada
+            System.out.println(); // Salto de línea después de cada fila
         }
+
+        System.out.println("\nSuma de todos los elementos: " + sumaTotal);
     }
 }
-
