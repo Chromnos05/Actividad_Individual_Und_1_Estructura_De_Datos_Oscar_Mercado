@@ -10,13 +10,14 @@ public class MatrizEjercicio {
                 { 7, 8, 9 }
         };
 
-        // Mostrar la matriz
-        System.out.println("Matriz 3x3:");
-        for (int i = 0; i < matriz.length; i++) {
-            for (int j = 0; j < matriz[i].length; j++) {
+        // Mostrar el recorrido por columnas
+        System.out.println("\nRecorrido por columnas:");
+        for (int j = 0; j < matriz[0].length; j++) { // Iterar sobre columnas
+            for (int i = 0; i < matriz.length; i++) { // Iterar sobre filas
                 System.out.print(matriz[i][j] + " ");
             }
-            System.out.println(); // Salto de línea por cada fila
+            System.out.println(); // Salto después de cada columna procesada
         }
     }
 }
+
