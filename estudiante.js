@@ -15,8 +15,24 @@ const estudiantes = [
     new Estudiante("María López", 19, 9.1)
 ];
 
-// Recorrer el arreglo para mostrar los datos
-estudiantes.forEach(est => {
-    console.log(`Nombre: ${est.nombre}, Edad: ${est.edad}, Promedio: ${est.promedio}`);
-});
+// Función de búsqueda lineal por nombre
+function buscarEstudiante(arreglo, nombreBuscado) {
+    for (let i = 0; i < arreglo.length; i++) {
+        if (arreglo[i].nombre === nombreBuscado) {
+            return arreglo[i]; // Retorna el objeto encontrado
+        }
+    }
+    return null; // Retorna null si no se encuentra
+}
+
+// Ejemplo de búsqueda
+const nombreABuscar = "Luis Pérez";
+const encontrado = buscarEstudiante(estudiantes, nombreABuscar);
+
+if (encontrado) {
+    console.log(`\nEstudiante encontrado: ${encontrado.nombre}, Edad: ${encontrado.edad}`);
+} else {
+    console.log(`\nEstudiante "${nombreABuscar}" no encontrado.`);
+}
+
 
