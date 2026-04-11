@@ -22,5 +22,30 @@ public class MatrizEjercicio {
         }
 
         System.out.println("\nSuma de todos los elementos: " + sumaTotal);
+
+        // Intercambiar filas
+        intercambiarPrimeraYUltima(matriz);
+
+        System.out.println("\nMatriz tras intercambiar primera y última fila:");
+        mostrarMatriz(matriz);
+    }
+
+    // Función para intercambiar la primera fila por la última
+    public static void intercambiarPrimeraYUltima(int[][] matriz) {
+        if (matriz.length > 1) {
+            int[] temp = matriz[0];
+            matriz[0] = matriz[matriz.length - 1];
+            matriz[matriz.length - 1] = temp;
+        }
+    }
+
+    // Función auxiliar para mostrar la matriz
+    public static void mostrarMatriz(int[][] matriz) {
+        for (int[] fila : matriz) {
+            for (int elemento : fila) {
+                System.out.print(elemento + " ");
+            }
+            System.out.println();
+        }
     }
 }
