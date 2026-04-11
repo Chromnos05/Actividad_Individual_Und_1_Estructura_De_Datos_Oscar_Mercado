@@ -36,10 +36,11 @@ public class SalaDeComputo {
         if (pc.isDisponible()) {
             pc.setDisponible(false);
             pc.setUsuario(nombreUsuario);
-            System.out.println("Éxito: Equipo #" + id + " asignado a " + nombreUsuario);
+            System.out.println("Exito: Equipo #" + id + " asignado a " + nombreUsuario);
         } else {
-            System.out.println("Error: El equipo #" + id + " ya está ocupado por " + pc.getUsuario());
+            System.out.println("Error: El equipo #" + id + " ya esta ocupado por " + pc.getUsuario());
         }
     }
 }
+
 

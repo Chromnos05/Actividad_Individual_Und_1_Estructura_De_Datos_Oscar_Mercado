@@ -12,10 +12,11 @@ public class Main {
         miSala.registrarUso(1, "Oscar Mercado");
         miSala.registrarUso(3, "Juan Perez");
         
-        // Intentar registrar uno que ya está ocupado
+        // Intentar registrar uno que ya esta ocupado
         miSala.registrarUso(1, "Maria Lopez");
 
-        // 3. Mostrar equipos disponibles después de los registros
+        // 3. Mostrar equipos disponibles despues de los registros
         miSala.mostrarDisponibles();
     }
 }
+
